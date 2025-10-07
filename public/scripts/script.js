@@ -151,7 +151,14 @@ const translations = {
         alt_notifications: "Back In 249 Notifications Screen showing user alerts",
         alt_map_view: "Back In 249 Map View showing memories by location",
         alt_settings: "Back In 249 Settings Screen with app preferences",
-        alt_connections: "Back In 249 Connections Screen showing user network"
+        alt_connections: "Back In 249 Connections Screen showing user network",
+        nav_download: "Direct Download",
+        download_alt_title:"Direct Download (For regions with Play Store restrictions)",
+        download_alt_description:"If the app is unavailable in your region on the Google Play Store, you can download the APK file directly below. For security, we recommend using the Play Store whenever possible.",
+        download_apk_title:"Download APK Directly",
+        download_apk_desc:"Latest stable version (v1.2.2)",
+        download_drive_title:"Google Drive Link",
+        download_drive_desc:"Get from Google Drive."
     },
     ar: {
         app_name: "Back In 249",
@@ -308,8 +315,16 @@ const translations = {
         alt_notifications: "شاشة الإشعارات في Back In 249 تعرض تنبيهات المستخدم",
         alt_map_view: "عرض الخريطة في Back In 249 يعرض الذكريات حسب الموقع",
         alt_settings: "شاشة الإعدادات في Back In 249 مع تفضيلات التطبيق",
-        alt_connections: "شاشة الاتصالات في Back In 249 تعرض شبكة المستخدم"
-
+        alt_connections: "شاشة الاتصالات في Back In 249 تعرض شبكة المستخدم",
+        // download section
+        nav_download: "تحميل مباشر",
+        download_alt_title:"تحميل مباشر (للمناطق التي بها قيود على متجر Play)",
+        download_alt_description:"إذا لم يكن التطبيق متاحًا في منطقتك على متجر Google Play، يمكنك تنزيل ملف APK مباشرة أدناه. لأمانك، نوصي باستخدام متجر Play كلما كان ذلك ممكنًا.",
+        download_apk_title:"تنزيل APK مباشرة",
+        download_apk_desc:"أحدث إصدار مستقر (v1.2.2)",
+        download_drive_title:"رابط Google Drive",
+        download_drive_desc:"الحصول من Google Drive."
+    
     }
 };
 
