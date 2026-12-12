@@ -1,36 +1,36 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="ar" dir="rtl">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Back In 249 - Home</title>
+    <title>Back In 249 - رجّعنا لسودان زمان</title>
     <meta name="title" content="Back In 249 - Journey Through Our Memories in Sudan">
-    <meta name="description" content="Back in 249 is an innovative app designed to take you on a journey back in time through Memories in Sudan. Share pictures, connect with fellow time travelers, and experience memories like never before.">
-    <meta name="keywords" content="Sudan, memories, photos, history, time travel, social app, Sudanese culture, nostalgia, Sudan war, Sudan conflict">
+    <meta name="description" content="Back in 249 مكانك عشان تشارك صور وذكريات السودان الحلوة. اتونس مع صحابك وارجع بالذاكرة لأيام الجمال. على أندرويد، وآيفون قريباً.">
+    <meta name="keywords" content="السودان, ذكريات, صور, سوداني, iOS, iPhone, Android, Sudan, memories, photos, history, time travel, social app, Sudanese culture, nostalgia, Sudan war, Sudan conflict">
     <meta name="author" content="Mutaz Abdalrhman">
     <meta name="robots" content="index, follow">
     
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://back-in-249.web.app/">
-    <meta property="og:title" content="Back In 249 - Journey Through Sudan's Memories">
-    <meta property="og:description" content="Share pictures, connect with fellow time travelers, and experience memories of Sudan like never before.">
+    <meta property="og:title" content="Back In 249 - رجّعنا لسودان زمان">
+    <meta property="og:description" content="شارك صور وذكريات السودان واتونس مع صحابك. على أندرويد، وآيفون قريباً.">
     <meta property="og:image" content="https://back-in-249.web.app/images/og-image.jpg">
     
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://back-in-249.web.app/">
-    <meta property="twitter:title" content="Back In 249 - Journey Through Sudan's Memories">
-    <meta property="twitter:description" content="Share pictures, connect with fellow time travelers, and experience memories of Sudan like never before.">
+    <meta property="twitter:title" content="Back In 249 - رجّعنا لسودان زمان">
+    <meta property="twitter:description" content="شارك صور وذكريات السودان واتونس مع صحابك. على أندرويد، وآيفون قريباً.">
     <meta property="twitter:image" content="https://back-in-249.web.app/images/twitter-image.jpg">
     
     <!-- Language and Alternate URLs -->
-    <meta property="og:locale" content="en_US">
-    <meta property="og:locale:alternate" content="ar_SA">
+    <meta property="og:locale" content="ar_SD">
+    <meta property="og:locale:alternate" content="en_US">
     <link rel="alternate" hreflang="en" href="https://back-in-249.web.app/" />
     <link rel="alternate" hreflang="ar" href="https://back-in-249.web.app/?lang=ar" />
-    <link rel="alternate" hreflang="x-default" href="https://back-in-249.web.app/" />
+    <link rel="alternate" hreflang="x-default" href="https://back-in-249.web.app/?lang=ar" />
     
     <!-- App Specific -->
     <meta name="application-name" content="Back In 249">
@@ -41,6 +41,8 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style/loadingScreen.css">
     <link rel="stylesheet" href="style/style.css">
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
@@ -89,6 +91,9 @@
                         <a class="nav-link" href="#screenshots" data-i18n="nav_screenshots">Screenshots</a>
                     </li>
                     <li class="nav-item">
+                        <a class="nav-link" href="#ios" data-i18n="nav_ios">iPhone</a>
+                    </li>
+                    <li class="nav-item">
                         <a class="nav-link" href="#download-alt" data-i18n="nav_download">Direct Download</a>
                     </li>
                     <li class="nav-item">
@@ -131,7 +136,11 @@
                 <div class="d-flex justify-content-center flex-wrap">
                     <a href="https://play.google.com/store/apps/details?id=com.t2h2soft.back_in_249"
                         class="btn btn-primary btn-lg mx-2 my-1">
-                        <i class="fab fa-google-play"></i> <span data-i18n="download_btn">Download Now</span>
+                        <i class="fab fa-google-play"></i> <span data-i18n="download_btn">Get the App</span>
+                    </a>
+                    <!-- TODO: when the App Store / TestFlight link exists, drop `disabled`/aria-disabled and set href -->
+                    <a href="#ios" class="btn btn-light btn-lg mx-2 my-1" id="ios-hero-btn">
+                        <i class="fab fa-apple"></i> <span data-i18n="ios_btn">iPhone</span>
                     </a>
                     <a href="#about" class="btn btn-outline-light btn-lg mx-2 my-1" data-i18n="learn_more">Learn More</a>
                 </div>
@@ -248,7 +257,20 @@
                                         <img src="images/profile2.jpg" class="d-block w-100 rounded shadow" alt="Connections Screen" data-i18n="alt_connections">
                                     </div>
                                 </div>
+                                                        <div class="carousel-item">
+                                <div class="row justify-content-center">
+                                    <div class="col-md-3 col-6 mb-3">
+                                        <img src="images/drawer.jpg" class="d-block w-100 rounded shadow" alt="Menu" loading="lazy">
+                                    </div>
+                                    <div class="col-md-3 col-6 mb-3">
+                                        <img src="images/settings.jpg" class="d-block w-100 rounded shadow" alt="Settings" loading="lazy">
+                                    </div>
+                                    <div class="col-md-3 col-6 mb-3">
+                                        <img src="images/notifications.jpg" class="d-block w-100 rounded shadow" alt="Notifications" loading="lazy">
+                                    </div>
+                                </div>
                             </div>
+                        </div>
                         </div>
                         <button class="carousel-control-prev" type="button" data-bs-target="#screenshotsCarousel" data-bs-slide="prev">
                             <span class="carousel-control-prev-icon" aria-hidden="true"></span>
@@ -272,7 +294,7 @@
             <div class="row mb-4">
                 <div class="col-md-12">
                     <div class="feature-card">
-                        <h3 data-i18n="version">Version: 1.0.0</h3>
+                        <h3 data-i18n="version">Version: 1.1.4</h3>
                         <p data-i18n="app_description">Back in 249 is an innovative app designed to take you on a
                             journey back in time. Share different pictures, connect with fellow time travelers, and
                             experience memories of Sudan like never before.</p>
@@ -290,9 +312,33 @@
                             <li data-i18n="feature3">Share experiences</li>
                             <li data-i18n="feature4">Discover exceptional memories</li>
                             <li data-i18n="feature5">Notifications and updates</li>
+                            <li data-i18n="feature6">On Android now, iPhone on the way</li>
                         </ul>
                     </div>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="feature-card text-center">
+                <h3 data-i18n="memorial_title">In memory · لن ننسى</h3>
+                <p class="mb-0" data-i18n="memorial_text">We remember the precious lives we lost.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- iOS -->
+    <section class="py-5" id="ios">
+        <div class="container">
+            <div class="feature-card text-center">
+                <i class="fab fa-apple fa-3x mb-3" style="color: var(--accent);"></i>
+                <h2 class="section-title" data-i18n="ios_title">On iPhone?</h2>
+                <p class="lead" data-i18n="ios_desc">The iOS version is in testing on TestFlight.</p>
+                <a href="mailto:back.in.249@gmail.com?subject=Back%20In%20249%20iOS%20TestFlight" class="btn btn-primary btn-lg">
+                    <i class="fab fa-apple"></i> <span data-i18n="ios_notify">Contact us to join the test</span>
+                </a>
             </div>
         </div>
     </section>
@@ -309,8 +355,8 @@
                             <i class="fas fa-download fa-3x mb-3 text-primary"></i>
                             <h5 class="card-title" data-i18n="download_apk_title">Download APK Directly</h5>
                             <p class="card-text " data-i18n="download_apk_desc">Latest stable version (v1.2.2)</p>
-                            <a href="download/Back-in-249_version_1_2_2.apk" class="btn btn-lg btn-primary mt-3 w-100" target="_blank" >
-                                <i class="fas fa-mobile-alt"></i> Download APK
+                            <a href="download/Back-in-249_version_1_2_2.zip" class="btn btn-lg btn-primary mt-3 w-100" target="_blank" >
+                                <i class="fas fa-mobile-alt"></i> <span data-i18n="download_apk_title">Download APK</span>
                             </a>
                         </div>
                     </div>
@@ -322,7 +368,7 @@
                             <h5 class="card-title" data-i18n="download_drive_title">Google Drive Link</h5>
                             <p class="card-text " data-i18n="download_drive_desc">Download the APK from our secure Google Drive.</p>
                             <a href="https://drive.google.com/file/d/12plgHGP0uvPim8ttUNsJrdenOqPoyTcA/view?usp=sharing" class="btn btn-lg btn-outline-success mt-3 w-100" target="_blank" >
-                                <i class="fas fa-cloud-download-alt"></i> Get from Drive
+                                <i class="fas fa-cloud-download-alt"></i> <span data-i18n="download_drive_title">Google Drive</span>
                             </a>
                         </div>
                     </div>
@@ -337,7 +383,7 @@
             <h2 class="section-title" data-i18n="contact_title">Contact & Support</h2>
 
             <div class="row">
-                <div class="col-md-4 mb-4">
+                <div class="col-md-6 col-lg-3 mb-4">
                     <div class="card h-100 text-center">
                         <div class="card-body">
                             <i class="fas fa-envelope fa-3x mb-3" style="color: var(--accent);"></i>
@@ -348,19 +394,19 @@
                     </div>
                 </div>
 
-                <div class="col-md-4 mb-4">
+                <div class="col-md-6 col-lg-3 mb-4">
                     <div class="card h-100 text-center">
                         <div class="card-body">
                             <i class="fas fa-globe fa-3x mb-3" style="color: var(--accent);"></i>
                             <h5 class="card-title" data-i18n="website">Website</h5>
                             <a href="https://back-in-249.web.app" target="_blank"
-                                class="card-link">www.back-in-249.com</a>
+                                class="card-link">back-in-249.web.app</a>
                             <p class="card-text mt-2" data-i18n="visit_website">Visit our official website</p>
                         </div>
                     </div>
                 </div>
 
-                <div class="col-md-4 mb-4">
+                <div class="col-md-6 col-lg-3 mb-4">
                     <div class="card h-100 text-center">
                         <div class="card-body">
                             <i class="fab fa-google-play fa-3x mb-3" style="color: var(--accent);"></i>
@@ -368,6 +414,16 @@
                             <a href="https://play.google.com/store/apps/details?id=com.t2h2soft.back_in_249"
                                 target="_blank" class="card-link" data-i18n="rate_app">Rate Our App</a>
                             <p class="card-text mt-2" data-i18n="leave_review">Leave us a review on Google Play</p>
+                        </div>
+                    </div>
+                </div>
+                            <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="card h-100 text-center">
+                        <div class="card-body">
+                            <i class="fab fa-apple fa-3x mb-3" style="color: var(--accent);"></i>
+                            <h5 class="card-title" data-i18n="app_store">App Store</h5>
+                            <a href="#ios" class="card-link" data-i18n="app_store_link">Coming soon</a>
+                            <p class="card-text mt-2" data-i18n="app_store_desc">iPhone version on the way</p>
                         </div>
                     </div>
                 </div>
@@ -397,7 +453,7 @@
 
                             <a href="https://play.google.com/store/apps/details?id=com.t2h2soft.back_in_249"
                                 class="btn btn-primary" data-i18n="rate_btn">
-                                Rate Us on Play Store
+                                Rate us on Play Store
                             </a>
 
                             <p class="mt-3" data-i18n="thank_you">Thank you for using Back in 249! We appreciate your
@@ -434,7 +490,7 @@
                     <i class="fab fa-instagram"></i>
                 </a>
             </div>
-            <p>© 2025 Back In 249. <span data-i18n="rights_reserved">All rights reserved.</span></p>
+            <p>© 2026 Back In 249. <span data-i18n="rights_reserved">All rights reserved.</span></p>
             <p data-i18n="footer_message">Relive your past, cherish your present, and look forward to your future.</p>
         </div>
     </footer>
@@ -447,9 +503,10 @@
   "@context": "https://schema.org",
   "@type": "MobileApplication",
   "name": "Back In 249",
-  "description": "App for sharing memories and photos of Sudan",
+  "description": "Share memories and photos of Sudan. Android now, iPhone coming soon.",
+  "inLanguage": ["ar-SD", "en"],
   "applicationCategory": "SocialNetworkingApplication",
-  "operatingSystem": "Android",
+  "operatingSystem": "Android, iOS",
   "offers": {
     "@type": "Offer",
     "price": "0",

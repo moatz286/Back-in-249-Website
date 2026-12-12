@@ -572,3 +572,6 @@ body.rtl .policy-container ul {
         margin: 1rem;
     }
 }
+/* Arabic typography */
+body.rtl, html[lang="ar"] body { font-family: 'Tajawal', 'Segoe UI', Tahoma, sans-serif; }
+body.rtl .feature-list { padding-right: 1.2rem; padding-left: 0; }
