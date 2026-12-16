@@ -355,10 +355,30 @@ let currentLang = localStorage.getItem('language') || 'ar';
 // Theme toggle
 function toggleTheme() {
     document.body.classList.toggle('dark-mode');
-    // Save preference to localStorage
+    // Save preference to localStorage, so it is kept after a reload
     const isDark = document.body.classList.contains('dark-mode');
     localStorage.setItem('darkMode', isDark);
+    syncThemeIcon();
 }
+
+// The toggle shows a sun in dark mode (to go back to light) and a moon in light mode.
+function syncThemeIcon() {
+    const isDark = document.body.classList.contains('dark-mode');
+    document.querySelectorAll('.theme-toggle i').forEach(icon => {
+        icon.className = isDark ? 'fas fa-sun' : 'fas fa-moon';
+    });
+}
+
+// Restore the saved theme. Each page also does this in a small script right
+// after <body>, so a dark page doesn't flash light first; this covers pages
+// without it.
+function applySavedTheme() {
+    if (localStorage.getItem('darkMode') === 'true') {
+        document.body.classList.add('dark-mode');
+    }
+    syncThemeIcon();
+}
+document.addEventListener('DOMContentLoaded', applySavedTheme);
 
 // Function to apply translations
 function applyTranslations(lang) {
@@ -442,15 +462,7 @@ document.addEventListener('DOMContentLoaded', function () {
         currentLang = langParam;
     }
 
-    // Apply saved theme
-    const savedTheme = localStorage.getItem('theme');
-    if (savedTheme) {
-        document.documentElement.setAttribute('data-theme', savedTheme);
-        const themeIcon = document.querySelector('.theme-toggle i');
-        if (themeIcon) {
-            themeIcon.className = savedTheme === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
-        }
-    }
+    // The saved theme is applied by applySavedTheme()
     // Smooth scrolling for anchor links
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener('click', function (e) {

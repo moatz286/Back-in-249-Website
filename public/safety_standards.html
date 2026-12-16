@@ -14,6 +14,8 @@
 </head>
 
 <body>
+    <!-- Dark mode, if chosen before: set before the page draws, so it doesn't flash light -->
+    <script>if (localStorage.getItem('darkMode') === 'true') document.body.classList.add('dark-mode');</script>
   <!-- Loading Screen -->
     <div id="loading-screen">
         <div class="loading-content">

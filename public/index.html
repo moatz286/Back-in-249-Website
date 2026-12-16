@@ -57,6 +57,8 @@
 </head>
 
 <body>
+    <!-- Dark mode, if chosen before: set before the page draws, so it doesn't flash light -->
+    <script>if (localStorage.getItem('darkMode') === 'true') document.body.classList.add('dark-mode');</script>
     <!-- Loading Screen -->
     <div id="loading-screen">
         <div class="loading-content">
@@ -128,7 +130,6 @@
             </div>
         </div>
     </nav>
-    <div class="nubian-band" aria-hidden="true"></div>
 
     <!-- Hero Section -->
     <section class="hero py-5" id="home">
@@ -484,7 +485,6 @@
 
     <!-- Footer -->
     <footer class="py-4">
-        <div class="nubian-band footer-band" aria-hidden="true"></div>
         <img src="images/logo-mark.svg" alt="" class="footer-mark logo-light" width="54" height="54">
         <img src="images/logo-mark-dark.svg" alt="" class="footer-mark logo-dark" width="54" height="54">
         <div class="container text-center">
