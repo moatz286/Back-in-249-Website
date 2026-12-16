@@ -765,3 +765,16 @@ footer .footer-mark {
 footer .footer-band {
     margin: -1.5rem 0 1.5rem;
 }
+
+/* "249" in the colours of the Sudan flag: red, white and black stripes with
+   the green triangle at the hoist, the same as in the logo */
+.flag-num {
+    background:
+        linear-gradient(to bottom right, #007229 50%, transparent 50.5%) top left / 34% 50% no-repeat,
+        linear-gradient(to top right, #007229 50%, transparent 50.5%) bottom left / 34% 50% no-repeat,
+        linear-gradient(#D21034 0 36%, #FFFFFF 36% 64%, #000000 64%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-text-stroke: 1px rgba(244, 231, 207, 0.85);
+}
