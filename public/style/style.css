@@ -778,3 +778,12 @@ footer .footer-band {
     color: transparent;
     -webkit-text-stroke: 1px rgba(244, 231, 207, 0.85);
 }
+
+/* The logo in light and dark mode: the teal skyline on its sand tile in
+   light mode; in dark mode the white tile where the logo is small (navbar,
+   footer) and the bare skyline, without a tile, where it is large (hero,
+   loading screen). */
+body:not(.dark-mode) .logo-dark,
+body.dark-mode .logo-light {
+    display: none !important;
+}
