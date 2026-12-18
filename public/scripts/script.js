@@ -67,6 +67,14 @@ const translations = {
         term10_info: "If you have any questions about these Terms of Service, please contact us:",
         term10_info1: "Email: back.in.249@gmail.com",
         // Privacy policy page translations
+        delete_account_page_title: "Delete Account - Back in 249",
+        delete_account_title: "Delete your account and data",
+        delete_account_intro: "You can delete your account and everything you shared at any time inside the app: open the menu, go to Settings, then Delete account. If you can't open the app, send us a request below and we will contact you at the email you give.",
+        delete_what: "Deleting your account removes your profile, your posts and the photos you uploaded.",
+        delete_name_label: "Your name",
+        delete_email_label: "The email you signed up with",
+        delete_details_label: "Request details",
+        delete_submit: "Request deletion",
         privacy_policy_title: "Privacy Policy for Back in 249",
         effective_date: "Effective Date:",
         date_value: "20/10/2024",
@@ -238,6 +246,14 @@ const translations = {
         term10_info: "إذا كان لديك أي أسئلة حول شروط الخدمة هذه، فيرجى الاتصال بنا:",
         term10_info1: "البريد الإلكتروني: back.in.249@gmail.com",
         // Privacy policy page translations
+        delete_account_page_title: "حذف الحساب - Back in 249",
+        delete_account_title: "احذف حسابك وبياناتك",
+        delete_account_intro: "تقدر تحذف حسابك وكل حاجة شاركتها في أي وقت من جوّه التطبيق: افتح القائمة، روح «الإعدادات»، ثم «حذف الحساب». لو ما قادر تفتح التطبيق، ابعت لينا الطلب هنا وبنتواصل معاك على الإيميل البتكتبو.",
+        delete_what: "حذف الحساب بيمسح ملفك الشخصي ومنشوراتك والصور البترفعتها.",
+        delete_name_label: "اسمك",
+        delete_email_label: "الإيميل البسجلت بيهو",
+        delete_details_label: "تفاصيل الطلب",
+        delete_submit: "اطلب الحذف",
         privacy_policy_title: "سياسة الخصوصية لـ Back in 249",
         effective_date: "تاريخ السريان:",
         date_value: "2024/10/20",
@@ -413,6 +429,9 @@ function applyTranslations(lang) {
 
 // Function to update meta tags for SEO
 function updateMetaTags(lang) {
+    // Only the home page has a description meta tag. Other pages keep their own
+    // translated <title>, and must not throw here (that left the splash stuck).
+    if (!document.querySelector('meta[name="description"]')) return;
     if (lang === 'ar') {
         document.title = "Back In 249 - رجّعنا لسودان زمان";
         document.querySelector('meta[name="description"]').setAttribute('content',

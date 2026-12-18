@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 
 <head>
     <meta charset="UTF-8">
@@ -10,7 +10,13 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style/loadingScreen.css">
     <link rel="stylesheet" href="style/style.css">
-    <script src="scripts/script.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
+    <meta name="theme-color" content="#1E6B63">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
 
 </head>
 
@@ -21,9 +27,11 @@
     <div id="loading-screen">
         <div class="loading-content">
             <div class="loading-logo">
-                <i class="fas fa-clock"></i>
+                <img src="images/logo-mark.svg" alt="" class="logo-light" width="108" height="108">
+                <img src="images/logo-mark-bare.svg" alt="" class="logo-dark" width="108" height="108">
             </div>
-            <h1 class="loading-title">Back In 249</h1>
+            <h1 class="loading-title">Back In <span class="flag-num">249</span></h1>
+            <p class="loading-tagline" lang="ar" dir="rtl">رجّعنا لسودان زمان</p>
             <p class="loading-text" data-i18n="loading_message">Loading your memories...</p>
             <div class="loading-progress-container">
                 <div class="loading-progress-bar" id="loading-progress"></div>
@@ -35,8 +43,9 @@
     <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
         <div class="container">
             <a class="navbar-brand" href="index.html">
-                <!-- <i class="fas fa-clock"></i> -->
-                <span data-i18n="app_name">Back In 249</span>
+                <img src="images/logo-mark.svg" alt="" class="brand-mark logo-light" width="38" height="38">
+                <img src="images/logo-mark-dark.svg" alt="" class="brand-mark logo-dark" width="38" height="38">
+                <span>Back In <span class="flag-num">249</span></span>
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
                 <span class="navbar-toggler-icon"></span>
@@ -55,7 +64,7 @@
                 </ul>
                 <div class="d-flex align-items-center">
                     <div class="social-icons me-3">
-                        <a href="https://facebook.com" target="_blank" class="social-icon" aria-label="Facebook">
+                        <a href="https://facebook.com/profile.php?id=61580539276680" target="_blank" class="social-icon" aria-label="Facebook">
                             <i class="fab fa-facebook-f"></i>
                         </a>
                         <a href="https://x.com/back_in_249" target="_blank" class="social-icon" aria-label="Twitter">
@@ -227,9 +236,11 @@
     </div>
     <!-- Footer -->
     <footer class="py-4">
+        <img src="images/logo-mark.svg" alt="" class="footer-mark logo-light" width="54" height="54">
+        <img src="images/logo-mark-dark.svg" alt="" class="footer-mark logo-dark" width="54" height="54">
         <div class="container text-center">
             <div class="footer-social mb-3">
-                <a href="https://www.facebook.com" target="_blank" aria-label="Facebook">
+                <a href="https://www.facebook.com/profile.php?id=61580539276680" target="_blank" aria-label="Facebook">
                     <i class="fab fa-facebook-f"></i>
                 </a>
                 <a href="https://x.com/back_in_249" target="_blank" aria-label="X">
@@ -239,15 +250,11 @@
                     <i class="fab fa-instagram"></i>
                 </a>
             </div>
-            <p>© 2025 Back In 249. <span data-i18n="rights_reserved">All rights reserved.</span></p>
+            <p>© 2026 Back In 249. <span data-i18n="rights_reserved">All rights reserved.</span></p>
             <p data-i18n="footer_message">Relive your past, cherish your present, and look forward to your future.</p>
         </div>
     </footer>
-
-
-    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.3/dist/umd/popper.min.js"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.3.0/js/bootstrap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
     <script src="scripts/script.js"></script>
 </body>
 
