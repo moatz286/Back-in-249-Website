@@ -773,3 +773,14 @@ body:not(.dark-mode) .logo-dark,
 body.dark-mode .logo-light {
     display: none !important;
 }
+
+/* Dark mode: --accent is the brand teal, too dark to read as text on the dark
+   cards (about 2:1). Use a lighter teal for text and the checkmarks. */
+.dark-mode .policy-container h1,
+.dark-mode .policy-container h2,
+.dark-mode .policy-section h2,
+.dark-mode .policy-section h3,
+.dark-mode .policy-links a:hover,
+.dark-mode .feature-list li:before {
+    color: #7FD6C6;
+}
