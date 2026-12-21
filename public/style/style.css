@@ -1,14 +1,28 @@
 :root {
-    --primary-light: #54CCA0;
-    --primary-dark: #398378;
-    --accent: #31C48D;
-    --card-light: #C9EFC7;
-    --card-dark: #31C48D;
-    --text-light: #398378;
+    /* The brand palette, shared with the app's logo and theme: the teal of a
+       painted Nubian door, the sand and terracotta of mud-brick walls and the
+       Meroe pyramids, the gold of a Sudanese sunset, the blue of the Nile. */
+    --teal: #1E6B63;
+    --teal-dark: #174F49;
+    --teal-light: #2E8A7E;
+    --sand: #F4E7CF;
+    --sand-wall: #EEE6D8;
+    --terracotta: #C4512E;
+    --terracotta-light: #E9774F;
+    --gold: #E9A23B;
+    --nile: #2C7FA8;
+    --ink: #13211F;
+
+    --primary-light: var(--teal-light);
+    --primary-dark: var(--teal-dark);
+    --accent: var(--teal);
+    --card-light: var(--sand);
+    --card-dark: #1B2E2B;
+    --text-light: var(--teal);
     --text-dark: white;
-    --divider: #ADBFB8;
-    --bg-dark: #202020;
-    --bg-light: #f8f9fa;
+    --divider: #D9CBB0;
+    --bg-dark: var(--ink);
+    --bg-light: #FBF7EF;
 }
 
 body {
@@ -575,3 +589,198 @@ body.rtl .policy-container ul {
 /* Arabic typography */
 body.rtl, html[lang="ar"] body { font-family: 'Tajawal', 'Segoe UI', Tahoma, sans-serif; }
 body.rtl .feature-list { padding-right: 1.2rem; padding-left: 0; }
+
+
+/* ------------------------------------------------------------------
+   Sudanese touches: the doodle wallpaper from
+   the app, Reem Kufi lettering and the logo's colours.
+   ------------------------------------------------------------------ */
+
+.navbar-brand,
+.section-title,
+.hero h1,
+.loading-title {
+    font-family: 'Reem Kufi', 'Tajawal', 'Segoe UI', sans-serif;
+    font-weight: 700;
+}
+
+.navbar,
+.dark-mode .navbar {
+    background-color: var(--teal-dark);
+}
+
+.navbar-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: .55rem;
+}
+
+.navbar-brand .brand-mark {
+    height: 38px;
+    width: auto;
+}
+
+/* The hero: the photo, washed in a sunset, with the logo on top */
+.hero {
+    background: linear-gradient(rgba(19, 33, 31, 0.55), rgba(142, 58, 32, 0.45)),
+        url('../images/hero2.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.dark-mode .hero {
+    background: linear-gradient(rgba(19, 33, 31, 0.8), rgba(19, 33, 31, 0.6)),
+        url('../images/hero3.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    background-color: rgba(19, 33, 31, 0.72);
+    border: 2px solid rgba(244, 231, 207, 0.25);
+}
+
+.hero-logo {
+    width: 220px;
+    max-width: 60%;
+    height: auto;
+    margin-bottom: 1rem;
+}
+
+.btn-primary {
+    background-color: var(--terracotta);
+    border-color: var(--terracotta);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: #A8421F;
+    border-color: #A8421F;
+}
+
+.screenshot-expand {
+    background: rgba(196, 81, 46, 0.85);
+}
+
+.screenshot-expand:hover {
+    background: var(--terracotta);
+}
+
+/* The app's doodle wallpaper behind the screenshots */
+#screenshots {
+    background: url('../images/sudan-doodles-light.png') repeat;
+    background-size: 400px auto;
+}
+
+.dark-mode #screenshots {
+    background: url('../images/sudan-doodles-dark.png') repeat;
+    background-size: 400px auto;
+}
+
+#screenshots::before {
+    display: none;
+}
+
+.section-title {
+    color: var(--teal);
+}
+
+.section-title:after {
+    background: linear-gradient(90deg, var(--terracotta) 0 33%, var(--gold) 33% 66%, var(--teal) 66%);
+}
+
+.dark-mode .section-title {
+    color: var(--sand);
+}
+
+.feature-list li:before {
+    color: var(--terracotta);
+}
+
+footer,
+.dark-mode footer {
+    background-color: var(--teal-dark);
+}
+
+footer .footer-mark {
+    display: block;
+    margin: 0 auto .75rem;
+    height: 54px;
+    width: auto;
+}
+
+.policy-section {
+    background-color: rgba(244, 231, 207, 0.6);
+}
+
+.policy-links a:hover {
+    color: var(--terracotta);
+    background-color: rgba(196, 81, 46, 0.08);
+}
+
+.dark-mode .policy-section {
+    background-color: rgba(46, 138, 126, 0.15);
+}
+
+.dark-mode .card {
+    background-color: var(--card-dark);
+}
+
+/* Loading screen */
+#loading-screen {
+    background: radial-gradient(circle at 50% 40%, var(--teal-light) 0%, var(--teal) 45%, var(--teal-dark) 100%);
+}
+
+.loading-logo img {
+    height: 108px;
+    width: auto;
+    filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.3));
+}
+
+.loading-title .num {
+    color: var(--gold);
+}
+
+.loading-tagline {
+    font-family: 'Reem Kufi', 'Tajawal', sans-serif;
+    font-size: 1.3rem;
+    color: var(--sand);
+    margin-bottom: 14px;
+}
+
+.loading-progress-bar {
+    background: linear-gradient(90deg, var(--terracotta), var(--gold));
+}
+
+/* "249" in the colours of the Sudan flag: red, white and black stripes with
+   the green triangle at the hoist, the same as in the logo */
+.flag-num {
+    background:
+        linear-gradient(to bottom right, #007229 50%, transparent 50.5%) top left / 34% 50% no-repeat,
+        linear-gradient(to top right, #007229 50%, transparent 50.5%) bottom left / 34% 50% no-repeat,
+        linear-gradient(#D21034 0 36%, #FFFFFF 36% 64%, #000000 64%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-text-stroke: 1px rgba(244, 231, 207, 0.85);
+}
+
+/* The logo in light and dark mode: the teal skyline on its sand tile in
+   light mode; in dark mode the white tile where the logo is small (navbar,
+   footer) and the bare skyline, without a tile, where it is large (hero,
+   loading screen). */
+body:not(.dark-mode) .logo-dark,
+body.dark-mode .logo-light {
+    display: none !important;
+}
+
+/* Dark mode: --accent is the brand teal, too dark to read as text on the dark
+   cards (about 2:1). Use a lighter teal for text and the checkmarks. */
+.dark-mode .policy-container h1,
+.dark-mode .policy-container h2,
+.dark-mode .policy-section h2,
+.dark-mode .policy-section h3,
+.dark-mode .policy-links a:hover,
+.dark-mode .feature-list li:before {
+    color: #7FD6C6;
+}
