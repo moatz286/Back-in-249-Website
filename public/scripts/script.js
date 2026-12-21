@@ -396,6 +396,23 @@ function applySavedTheme() {
 }
 document.addEventListener('DOMContentLoaded', applySavedTheme);
 
+// Screenshots that exist in an Arabic version (images/ar/<same file name>)
+const ARABIC_SCREENSHOTS = ['feed.jpg', 'feed2.jpg', 'profile.jpg', 'profile2.jpg', 'search-page.png',
+    'upload.jpg', 'upload2.jpg', 'reaction.jpg', 'suggestions.png', 'drawer.jpg', 'settings.jpg', 'notifications.jpg'];
+
+function swapScreenshots(lang) {
+    const folder = lang === 'ar' ? 'images/ar/' : 'images/';
+    const swap = (element, attr) => {
+        const value = element.getAttribute(attr) || '';
+        const match = value.match(/^images\/(?:ar\/)?([^/]+)$/);
+        if (match && ARABIC_SCREENSHOTS.includes(match[1])) {
+            element.setAttribute(attr, folder + match[1]);
+        }
+    };
+    document.querySelectorAll('img[src^="images/"]').forEach(img => swap(img, 'src'));
+    document.querySelectorAll('a[href^="images/"]').forEach(a => swap(a, 'href'));
+}
+
 // Function to apply translations
 function applyTranslations(lang) {
     document.documentElement.lang = lang;
@@ -412,6 +429,9 @@ function applyTranslations(lang) {
             }
         }
     });
+
+    // Screenshots: show the Arabic app screenshots when the page is in Arabic
+    swapScreenshots(lang);
 
     // Update language toggle button text
     const toggleBtn = document.querySelector('.lang-toggle');
